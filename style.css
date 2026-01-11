@@ -1,0 +1,117 @@
+* {
+    border-collapse: collapse;
+    margin: auto auto;
+}
+
+td {
+    height: 40px;
+    width: 40px;
+}
+
+
+/* RED */
+
+.red {
+    background-color: red;
+}
+
+.home-red {
+    background-image: url(./images/2R\ Star.png);
+    /* background-repeat: no-repeat; */
+}
+
+.red-circle {
+    background-image: url(./images/CR.png);
+    background-repeat: no-repeat;
+}
+
+.red-star {
+    border: 2px solid black;
+    background-image: url(./images/1R\ star.png);
+    background-repeat: no-repeat;
+}
+
+/* GREEN */
+.green {
+    background-color: green;
+}
+
+.home-green {
+    background-image: url(./images/2G\ Star.png);
+    /* background-repeat: no-repeat; */
+}
+
+.green-circle {
+    background-image: url(./images/CG.png);
+    background-repeat: no-repeat;
+}
+
+.green-star {
+    border: 2px solid black;
+    background-image: url(./images/1G\ Star.png);
+    background-repeat: no-repeat;
+}
+
+/* BLUE */
+.blue {
+    background-color: blue
+}
+
+.home-blue {
+    background-image: url(./images/2B\ Star.png);
+    /* background-repeat: no-repeat; */
+}
+
+.blue-circle {
+    background-image: url(./images/CB.png);
+    background-repeat: no-repeat;
+}
+
+.blue-star {
+    border: 2px solid black;
+    background-image: url(./images/1B\ Star.png);
+    background-repeat: no-repeat;
+}
+
+/* YELLOW */
+.yellow {
+    background-color: yellow;
+}
+
+.home-yellow {
+    background-image: url(./images/2Y\ Star.png);
+    /* background-repeat: no-repeat; */
+}
+
+.yellow-circle {
+    background-image: url(./images/CY.png);
+    background-repeat: no-repeat;
+}
+
+.yellow-star {
+    border: 2px solid black;
+    background-image: url(./images/1Y\ Star.png);
+    background-repeat: no-repeat;
+}
+
+/* MAIN */
+.main {
+    border: 2px solid black;
+}
+
+.main-corner {
+    border: 2px solid black;
+    /* background-image: url(./images/1M\ Star.png); */
+    background-repeat: no-repeat;
+    background-color: black;
+}
+
+.black {
+    border: 2px solid black;
+    background-image: url(./images/2M\ Star.png);
+    /* background-repeat: no-repeat; */
+}
+
+.tat{
+    border: 2px solid black;
+}
